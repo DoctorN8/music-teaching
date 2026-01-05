@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Nathan St. Pierre – Elementary General Music</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta
+    name="description"
+    content="Teaching portfolio for Dr. Nathan St. Pierre, elementary general music and choir educator focused on joyful, standards-based music learning."
+  />
+  <style>
+    :root {
+      --bg: #f9fafb;
+      --bg-alt: #ffffff;
+      --accent: #2563eb;
+      --accent-soft: #dbeafe;
+      --text: #111827;
+      --muted: #4b5563;
+      --border: #e5e7eb;
+      --shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+      --radius: 10px;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+        sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.6;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover,
+    a:focus-visible {
+      text-decoration: underline;
+    }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(249, 250, 251, 0.98);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0.5rem 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+    .nav-title {
+      font-weight: 600;
+      font-size: 0.95rem;
+      white-space: nowrap;
+    }
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      font-size: 0.85rem;
+    }
+    .nav-links a {
+      padding: 0.25rem 0.6rem;
+      border-radius: 999px;
+      background: transparent;
+      border: 1px solid transparent;
+    }
+    .nav-links a:hover,
+    .nav-links a:focus-visible {
+      background: var(--accent-soft);
+      border-color: var(--accent-soft);
+      text-decoration: none;
+    }
+    main {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 1.5rem 1rem 3rem;
+    }
+    section {
+      margin-bottom: 2.5rem;
+      padding: 1.5rem;
+      background: var(--bg-alt);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+    }
+    h1,
+    h2,
+    h3 {
+      margin: 0 0 0.75rem;
+      line-height: 1.25;
+    }
+    h1 {
+      font-size: 1.7rem;
+    }
+    h2 {
+      font-size: 1.2rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.35rem;
+      margin-bottom: 0.85rem;
+    }
+    h3 {
+      font-size: 1rem;
+      margin-top: 1rem;
+    }
+    p {
+      margin: 0 0 0.75rem;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .tagline {
+      font-size: 1rem;
+      font-weight: 500;
+      color: var(--accent);
+    }
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin: 0.75rem 0 0.25rem;
+    }
+    .pill {
+      padding: 0.15rem 0.65rem;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: #1e40af;
+      font-size: 0.75rem;
+      white-space: nowrap;
+    }
+    .two-col {
+      display: grid;
+      grid-template-columns: minmax(0, 2fr) minmax(0, 2fr);
+      gap: 1.25rem;
+    }
+    .card {
+      padding: 0.85rem 1rem;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: #f9fafb;
+    }
+    .card h3 {
+      margin-top: 0;
+    }
+    ul {
+      margin: 0.25rem 0 0.75rem 1.1rem;
+      padding: 0;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    li {
+      margin-bottom: 0.3rem;
+    }
+    .media-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+      margin-top: 0.75rem;
+    }
+    figure {
+      margin: 0;
+      padding: 0.75rem;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: #f9fafb;
+      font-size: 0.85rem;
+    }
+    figcaption {
+      margin-top: 0.4rem;
+      color: var(--muted);
+    }
+    .quote {
+      border-left: 3px solid var(--accent);
+      padding-left: 0.6rem;
+      margin: 0.4rem 0;
+      font-size: 0.9rem;
+      color: var(--muted);
+      font-style: italic;
+    }
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 0.75rem;
+    }
+    .btn {
+      display: inline-block;
+      padding: 0.4rem 0.9rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      border: 1px solid var(--accent);
+      background: var(--accent);
+      color: #ffffff;
+      text-decoration: none;
+    }
+    .btn--ghost {
+      background: transparent;
+      color: var(--accent);
+    }
+    .small-label {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+    footer {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 1rem 2rem;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+    @media (max-width: 700px) {
+      .nav {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .two-col {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      section {
+        padding: 1.25rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="nav" aria-label="Primary">
+      <div class="nav-title">Dr. Nathan St. Pierre</div>
+      <div class="nav-links">
+        <a href="#top">Home</a>
+        <a href="#about">About &amp; CV</a>
+        <a href="#philosophy">Philosophy</a>
+        <a href="#classroom">Elementary Music</a>
+        <a href="#voices">Student &amp; Colleague Voices</a>
+        <a href="#professional">Writing &amp; PD</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section aria-labelledby="hero-heading">
+      <h1 id="hero-heading">Elementary General Music &amp; Choir</h1>
+      <p class="tagline">
+        Joyful, standards-based music learning for every child.
+      </p>
+      <p>
+        Dr. Nathan St. Pierre is an experienced K–12 music educator and department
+        chair with a Ph.D. in Music Education, specializing in assessment, motivation,
+        and grading practices in performance and general music settings.
+      </p>
+      <div class="pill-row">
+        <span class="pill">Elementary General Music (K–5)</span>
+        <span class="pill">Choral Leadership</span>
+        <span class="pill">Standards-Based Assessment</span>
+        <span class="pill">Inclusive, SEL-Aligned Practice</span>
+      </div>
+      <div class="btn-row" aria-label="Quick links">
+        <a class="btn" href="#classroom">View classroom practice</a>
+        <a class="btn btn--ghost" href="#voices">See impact &amp; feedback</a>
+      </div>
+      <div class="media-grid" style="margin-top: 1.25rem;">
+        <figure>
+          <img
+            src="images/Teaching Portfolio/Montclair-es-teaching.jpg"
+            alt="Elementary music classroom with students on a colorful rug while the teacher leads from the piano."
+            style="max-width: 100%; border-radius: 6px;"
+          />
+          <figcaption>
+            Music Classroom Instruction &mdash; whole-group singing, movement, and
+            instrument work in an elementary general music setting.
+          </figcaption>
+        </figure>
+        <figure>
+          <img
+            src="images/Teaching Portfolio/montclair-es-conducting.jpg"
+            alt="Elementary chorus performing on stage in white shirts with a conductor in front of them."
+            style="max-width: 100%; border-radius: 6px;"
+          />
+          <figcaption>
+            Elementary Chorus Performance &mdash; cultivating community, confidence,
+            and musical excellence on stage.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="about" aria-labelledby="about-heading">
+      <h2 id="about-heading">About &amp; CV</h2>
+      <div class="two-col">
+        <div>
+          <p>
+            Nathan has taught general music and chorus across elementary, middle, and
+            high school, including K–5 general music and chorus at Montclair and
+            Hopewell Elementary, middle school choir at Ronald Reagan MS, and high
+            school choral ensembles and department leadership at Gar-Field Senior High
+            School.
+          </p>
+          <p>
+            He holds a Ph.D. in Music Education from George Mason University, an M.Ed.
+            in Kodály Music Education from Loyola University Maryland, and a B.M. in
+            Music Education (vocal emphasis) from The Hartt School.
+          </p>
+
+          <h3>Selected roles</h3>
+          <ul>
+            <li>General Music Teacher (K–5), Montclair and Hopewell Elementary</li>
+            <li>Choral Director, Ronald Reagan Middle School</li>
+            <li>Department Chair &amp; Choral Director, Gar-Field Senior High School</li>
+          </ul>
+
+          <div class="btn-row">
+            <a class="btn" href="images/Teaching Portfolio/20251226_Portfolio_Resume.pdf">
+              Download Resume (PDF)
+            </a>
+          </div>
+        </div>
+        <div>
+          <div class="small-label">Highlights</div>
+          <div class="card">
+            <h3>Guest Conductor &amp; Honors</h3>
+            <figure>
+              <a href="https://www.youtube.com/watch?v=_-bFYbO1mRo&list=PL8k2r4f61bTpmxnv9Ny2DgeufI3oUWyyr" target="_blank" rel="noreferrer">
+                <img
+                  src="images/Teaching Portfolio/AllCountyProgram.jpg"
+                  alt="Printed program listing Dr. Nathan St. Pierre as Guest Conductor for an elementary All-County Chorus."
+                  style="max-width: 100%; border-radius: 4px; cursor: pointer;"
+                />
+              </a>
+              <figcaption>
+                <strong>Elementary All-County Chorus Program</strong> &mdash; featured as Guest
+                Conductor with professional biography.
+              </figcaption>
+            </figure>
+            <figure style="margin-top: 0.6rem;">
+              <img
+                src="images/Teaching Portfolio/publication-acknowledge.jpg"
+                alt="Official commendation letter from the superintendent recognizing Nathan's peer-reviewed publication."
+                style="max-width: 100%; border-radius: 4px;"
+              />
+              <figcaption>
+                Official Commendation Letter recognizing a peer-reviewed article on
+                music education and grading.
+              </figcaption>
+            </figure>
+            <figure style="margin-top: 0.6rem;">
+              <img
+                src="images/Teaching Portfolio/student newspaper.jpg"
+                alt="Student newspaper article featuring Dr. St. Pierre's doctorate and teaching career."
+                style="max-width: 100%; border-radius: 4px;"
+              />
+              <figcaption>
+                Student News Article highlighting completion of a doctorate and a
+                decade of music teaching.
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="philosophy" aria-labelledby="philosophy-heading">
+      <h2 id="philosophy-heading">Philosophy &amp; Assessment</h2>
+      <div class="two-col">
+        <div>
+          <h3>Teaching philosophy</h3>
+          <p>
+            We teach in an age of high-stakes testing and unprecedented accountability. 
+            Within this climate, education's purpose is to prepare students to be 
+            contributing, independent members of a democratic society.
+          </p>
+          <p>
+            Music literacy is the vehicle by which students arrive at these goals. 
+            An authentic music literacy means that students should be able to 
+            read, write, perform, and create music independently.
+          </p>
+          <p>
+            This literacy work not only develops musically competent members of society; 
+            it also fosters critical thinking, collaboration, and a deep appreciation 
+            for the human experience across cultures.
+          </p>
+          <p>
+            As a music educator, I work toward the goal of authentic music literacy 
+            by ensuring every child feels safe to take musical risks and find joy in 
+            the process of mastery.
+          </p>
+        </div>
+        <div>
+          <h3>Assessment &amp; grading</h3>
+          <p>
+            Drawing on his research in achievement goal theory and grading practices,
+            Nathan designs assessment systems that emphasize mastery, feedback, and
+            student agency rather than points alone.
+          </p>
+          <ul>
+            <li>
+              Uses rubrics, performance checklists, and reflection prompts so students
+              understand what quality work sounds and looks like.
+            </li>
+            <li>
+              Builds in multiple opportunities to revisit skills, re-sing, and
+              re-assess as students gain confidence.
+            </li>
+            <li>
+              Communicates progress clearly to families, connecting musical growth to
+              broader habits of mind like persistence and collaboration.
+            </li>
+          </ul>
+          <figure style="margin-top: 0.6rem;">
+            <img
+              src="images/Teaching Portfolio/workshop-handout.jpg"
+              alt="Workshop handout titled 'How to Use Standards-based Grading' by Nathan St. Pierre."
+              style="max-width: 100%; border-radius: 4px;"
+            />
+            <figcaption>
+              Educational Workshop Handout on standards-based grading, used to support
+              colleagues in designing fair and motivating assessment practices.
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="classroom" aria-labelledby="classroom-heading">
+      <h2 id="classroom-heading">Elementary Music &amp; Choir</h2>
+      <div class="two-col">
+        <div>
+          <h3>General music (K–5)</h3>
+          <p>
+            In elementary general music, students experience a blend of singing,
+            movement, instruments, and listening that develops both musical skills and
+            classroom community.
+          </p>
+          <ul>
+            <li>
+              Lessons follow a predictable arc: warm-up, active music-making,
+              literacy or concept focus, and reflection.
+            </li>
+            <li>
+              Uses games, folk songs, and part-work activities to develop inner
+              hearing, rhythm, and ensemble awareness.
+            </li>
+            <li>
+              Differentiates tasks and supports so all students, including those with
+              diverse needs, can participate meaningfully.
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h3>Chorus &amp; performances</h3>
+          <p>
+            Nathan’s choir and musical theatre work emphasizes healthy vocal
+            production, expressive performance, and shared responsibility for a
+            successful event.
+          </p>
+          <ul>
+            <li>
+              Designs rehearsal structures that balance sectionals, full-ensemble
+              work, and student leadership opportunities.
+            </li>
+            <li>
+              Coordinates logistics with colleagues and families to ensure smooth
+              concerts and positive experiences for young performers.
+            </li>
+            <li>
+              Selects repertoire that is developmentally appropriate, culturally
+              responsive, and aligned with program goals.
+            </li>
+          </ul>
+          <figure style="margin-top: 0.6rem;">
+            <img
+              src="images/Teaching Portfolio/piedpiper-musicdirector.jpg"
+              alt="Red playbill for a youth production of Disney's Mulan Jr. listing Nathan as music director."
+              style="max-width: 100%; border-radius: 4px;"
+            />
+            <figcaption>
+              Pied Piper Theatre Playbill &mdash; music direction for youth musical
+              theatre, emphasizing collaboration and storytelling through song.
+            </figcaption>
+          </figure>
+          <figure style="margin-top: 0.6rem;">
+            <a href="https://www.youtube.com/watch?v=GZxE5SqKRY0" target="_blank" rel="noreferrer">
+              <img
+                src="images/Teaching Portfolio/mq2.jpg"
+                alt="6th Grade Chorus Concert video thumbnail"
+                style="max-width: 100%; border-radius: 4px; cursor: pointer;"
+              />
+            </a>
+            <figcaption>
+              <strong>6th Grade Chorus Concert</strong> — Demonstrating ensemble precision,
+              vocal blend, and expressive performance with oldest elementary students.
+            </figcaption>
+          </figure>
+          <figure style="margin-top: 0.6rem;">
+            <a href="https://www.youtube.com/watch?v=igA4ccid6Is" target="_blank" rel="noreferrer">
+              <img
+                src="images/Teaching Portfolio/mq3.jpg"
+                alt="Choral Mastery video thumbnail"
+                style="max-width: 100%; border-radius: 4px; cursor: pointer;"
+              />
+            </a>
+            <figcaption>
+              <strong>Choral Mastery</strong> — Showcasing complex part-singing and
+              performance etiquette in a concert setting.
+            </figcaption>
+          </figure>
+          <figure style="margin-top: 0.6rem;">
+            <a href="https://youtu.be/ySXzMqxOIrE" target="_blank" rel="noreferrer">
+              <img
+                src="images/Teaching Portfolio/montclair-pyramid.jpg"
+                alt="3rd-5th Grade Choir Performance video thumbnail"
+                style="max-width: 100%; border-radius: 4px; cursor: pointer;"
+              />
+            </a>
+            <figcaption>
+              <strong>3rd-5th Grade Choir Performance</strong> — Demonstrating age-appropriate
+              repertoire, vocal development, and ensemble skills with upper elementary students.
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="voices" aria-labelledby="voices-heading">
+      <h2 id="voices-heading">Student &amp; Colleague Voices</h2>
+      <div class="two-col">
+        <div>
+          <h3>From students</h3>
+          <p>
+            Student notes and letters highlight the way music class becomes a place
+            of belonging, encouragement, and growth.
+          </p>
+          <figure>
+            <img
+              src="images/Teaching Portfolio/Student-message-1.jpg"
+              alt="Pink handwritten note from a student describing how the teacher's mentor program helped during a difficult time."
+              style="max-width: 100%; border-radius: 4px;"
+            />
+            <figcaption>
+              Heartfelt Student Message expressing appreciation for support through a
+              challenging period.
+            </figcaption>
+          </figure>
+          <div class="quote">
+            “Thank you for pushing me to be my best self and for your super corny
+            jokes.”
+          </div>
+          <figure>
+            <img
+              src="images/Teaching Portfolio/student.jpg"
+              alt="Full-page farewell letter thanking the teacher for pushing the student to be their best."
+              style="max-width: 100%; border-radius: 4px; margin-top: 0.5rem;"
+            />
+            <figcaption>
+              Student Farewell Letter reflecting on high expectations, humor, and
+              long-term impact.
+            </figcaption>
+          </figure>
+          <figure style="margin-top: 0.6rem;">
+            <img
+              src="images/Teaching Portfolio/junior honor society.jpg"
+              alt="Pink note from National Junior Honor Society calling him the best chorus teacher ever."
+              style="max-width: 100%; border-radius: 4px;"
+            />
+            <figcaption>
+              National Junior Honor Society Note &mdash; “best chorus teacher ever”
+              recognition from student leaders.
+            </figcaption>
+          </figure>
+        </div>
+        <div>
+          <h3>From colleagues &amp; supervisors</h3>
+          <p>
+            Colleagues and administrators describe Nathan as a steady leader,
+            thoughtful mentor, and collaborative team member.
+          </p>
+          <figure>
+            <img
+              src="images/Teaching Portfolio/colleague-2.jpg"
+              alt="Handwritten note from a colleague thanking Nathan for mentorship and support during challenging times."
+              style="max-width: 100%; border-radius: 4px;"
+            />
+            <figcaption>
+              Colleague Note from Candice highlighting mentorship and support through
+              demanding school years.
+            </figcaption>
+          </figure>
+          <figure style="margin-top: 0.6rem;">
+            <img
+              src="images/Teaching Portfolio/colleague-letter-1.jpg"
+              alt="Card thanking Nathan for being a great team leader and Super Mentor at Montclair."
+              style="max-width: 100%; border-radius: 4px;"
+            />
+            <figcaption>
+              Colleague Card from Stephanie describing Nathan as a “great team leader”
+              and “Super Mentor.”
+            </figcaption>
+          </figure>
+          <figure style="margin-top: 0.6rem;">
+            <img
+              src="images/Teaching Portfolio/former supervisor.jpg"
+              alt="Card from former supervisor praising Nathan's masterful leadership and musical talent."
+              style="max-width: 100%; border-radius: 4px;"
+            />
+            <figcaption>
+              Former Supervisor Card affirming masterful leadership, musical skill,
+              and the strength of the programs he built.
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="professional" aria-labelledby="professional-heading">
+      <h2 id="professional-heading">Professional Writing &amp; PD</h2>
+      <div class="two-col">
+        <div>
+          <h3>Publications &amp; research</h3>
+          <p>
+            Nathan’s scholarly work bridges classroom practice and research on
+            motivation, grading, and tradition in music and fraternal organizations.
+          </p>
+          <ul>
+            <li>
+              Peer-reviewed article on music teacher grading practices and
+              achievement goal theory in music education.
+            </li>
+            <li>
+              Book and chapter contributions exploring tradition, song, and
+              community-building in Freemasonry.
+            </li>
+          </ul>
+          <p>
+            These works inform his approach to clear expectations, meaningful
+            feedback, and the role of ritual and routine in school music programs.
+          </p>
+        </div>
+        <div>
+          <h3>Workshops &amp; professional learning</h3>
+          <p>
+            Nathan regularly designs and leads professional development for teachers
+            on topics such as standards-based grading, assessment design, and
+            technology-enhanced learning.
+          </p>
+          <figure>
+            <img
+              src="images/Teaching Portfolio/workshop-handout.jpg"
+              alt="Handout detailing steps for unpacking standards and designing mastery opportunities."
+              style="max-width: 100%; border-radius: 4px;"
+            />
+            <figcaption>
+              Workshop Handout used in sessions on implementing standards-based
+              grading in music and performance classrooms.
+            </figcaption>
+          </figure>
+          <p style="margin-top: 0.6rem;">
+            Additional recent work includes instructional design and AI-supported
+            curriculum projects that strengthen assessment, feedback, and learner
+            engagement across disciplines.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact</h2>
+      <p>
+        For interviews, demo lessons, clinics, or collaborations in elementary
+        general music and choir, please reach out.
+      </p>
+      <ul>
+        <li>Email: <a href="mailto:nathan.stpierre@gmail.com">nathan.stpierre@gmail.com</a></li>
+        <li>Location: Palm Bay, Florida, USA</li>
+        <li>
+          LinkedIn:
+          <a href="https://www.linkedin.com/in/doctorn8/" target="_blank" rel="noreferrer">
+            linkedin.com/in/doctorn8
+          </a>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>
+      ©
+      <span id="year"></span>
+      Nathan St. Pierre. All rights reserved.
+    </p>
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </footer>
+</body>
+</html>
